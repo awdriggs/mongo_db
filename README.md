@@ -88,6 +88,7 @@ Visit http://localhost:3000 to make sure it is working locally.
 4. Add environment variable in Render dashboard:
    - Key: `MONGODB_URI`
    - Value: Your full MongoDB connection string
+![click to upload env](guide_images/render_env.png)
 5. Deploy!
 
 ## API Routes
